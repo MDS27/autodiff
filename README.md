@@ -24,17 +24,21 @@
 
 # 
 
-# \## Сборка и запуск (Visual Studio)
+# \## Сборка и запуск
 
-# 
+# Проект собирается через CMake (C++20) без привязки к файлам решения Visual Studio.
 
-# 1\. Откройте `AutoDiff.slnx` в Visual Studio (с поддержкой C++20 и MSVC).
+# Через терминал (Windows / Linux / macOS)
+# cmake -S . -B build
+# cmake --build build --config Release --parallel
 
-# 2\. Выберите конфигурацию `Debug|x64` или `Release|x64`.
+# Запуск примеров:
 
-# 3\. Назначьте `ad\_examples` стартовым проектом и выполните \*\*Build Solution\*\* (`Ctrl+Shift+B`).
+# Windows (MSVC / multi-config):
+# .\build\Release\ad_examples.exe
+# Linux / macOS (или single-config генераторы):
+# ./build/ad_examples
 
-# 4\. Запустите `ad\_examples` (`Ctrl+F5`) — в консоль выведутся пояснения, значения и эталонные проверки.
-
+# Для отладочной сборки замените Release на Debug (и путь к бинарнику на .\build\Debug\ad_examples.exe при необходимости).
 
 
